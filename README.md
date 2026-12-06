@@ -1,10 +1,14 @@
 <div align="center">
 
-# Hey, I'm Nezira
+# Hi, I'm Nezira
 
-### Software Engineer · Builder · Technical Project Manager · Faith-Driven Innovator
+<a href="https://github.com/Jennah198">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=0F6E56&center=true&vCenter=true&width=620&lines=Software+Engineer;Full-Stack+Developer;Technical+Project+Manager;Building+software+that+matters" alt="Typing animation" />
+</a>
 
-<img src="https://komarev.com/ghpvc/?username=Jennah198&style=flat-square&color=0F6E56&label=Profile+Views" alt="Profile Views" />
+<p>
+  <img src="https://komarev.com/ghpvc/?username=Jennah198&style=flat-square&color=0F6E56&label=Profile+Views" alt="Profile Views" />
+</p>
 
 </div>
 
@@ -12,13 +16,13 @@
 
 ## About Me
 
-I'm a **Software Engineering student, full-stack developer, and emerging technical project manager** focused on building practical software and turning ideas into working products.
+I am a **Software Engineering student, full-stack developer, and technical project manager** focused on building practical software and turning ideas into working products.
 
-* 💻 Full-stack development with **Next.js, React, Node.js, Python, and Odoo**
-* 🧠 Currently focused on **backend engineering, system architecture, AI integration, and data-driven systems**
-* 🗂️ Experience in **project coordination, team leadership, planning, and product execution**
-* 🚀 Interested in **AI-powered products, developer tools, automation, and entrepreneurship**
-* ✍️ Documenting my journey through **Code and Thought**
+- Full-stack development with **Next.js, React, Node.js, Python, and Odoo**
+- Current focus on **backend engineering, system architecture, AI integration, and data-driven systems**
+- Experience in **project coordination, team leadership, planning, and product execution**
+- Interested in **AI-powered products, developer tools, automation, and entrepreneurship**
+- Documenting my journey through **Code and Thought**
 
 ---
 
@@ -26,96 +30,78 @@ I'm a **Software Engineering student, full-stack developer, and emerging technic
 
 I focus on software that addresses real problems and can move beyond the prototype stage.
 
-* **Full-stack web applications**
-* **AI-powered applications and intelligent workflows**
-* **Business systems and process automation**
-* **Education, community, and social-impact platforms**
-* **Backend systems with strong data models and business logic**
-* **Digital products from idea to execution**
+- Full-stack web applications
+- AI-powered applications and intelligent workflows
+- Business systems and process automation
+- Education, community, and social-impact platforms
+- Backend systems with strong data models and business logic
+- Digital products from idea to execution
 
 ---
 
 ## Tech Stack
 
-### Languages
+**Languages**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=typescript,javascript,python,cpp,sql" />
+  <img src="https://skillicons.dev/icons?i=typescript,javascript,python,cpp,sql" alt="Languages" />
 </p>
 
-### Frontend
+**Frontend**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,html,css,vite" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,html,css,vite" alt="Frontend" />
 </p>
 
-### Backend
+**Backend**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,fastapi" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,fastapi" alt="Backend" />
 </p>
 
-### Databases & Services
+**Databases and Services**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,supabase,firebase,sqlite" />
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,supabase,firebase,sqlite" alt="Databases" />
 </p>
 
-### Tools & Platforms
+**Tools and Platforms**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,kubernetes,figma" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,kubernetes,figma" alt="Tools" />
 </p>
 
-### Current Stack
-
-**Python · Odoo · PostgreSQL · Docker · ORM · Backend Architecture · API Security · Data Integrity**
+**Current Stack:** Python · Odoo · PostgreSQL · Docker · ORM · Backend Architecture · API Security · Data Integrity
 
 ---
 
 ## Current Focus
 
-### Engineering
-
-* Deepening backend engineering
-* Building with Python and Odoo
-* Improving system architecture
-* Studying DSA and problem solving
-* Exploring practical AI integration
-
-### Product & Leadership
-
-* Managing software projects
-* Improving development workflows
-* Turning ideas into MVPs
-* Strengthening product thinking
-* Building technology around measurable needs
+| Engineering | Product and Leadership |
+| --- | --- |
+| Deepening backend engineering | Managing software projects |
+| Building with Python and Odoo | Improving development workflows |
+| Improving system architecture | Turning ideas into MVPs |
+| Studying DSA and problem solving | Strengthening product thinking |
+| Exploring practical AI integration | Building technology around measurable needs |
 
 ---
 
-## Projects & Experience
+## Projects and Experience
 
-My work spans several problem domains, including:
+My work spans several problem domains:
 
-* Education management
-* Islamic and community platforms
-* Business management systems
-* Complaint and issue tracking
-* Service marketplaces
-* AI-assisted applications
-* Business and portfolio websites
+- Education management
+- Islamic and community platforms
+- Business management systems
+- Complaint and issue tracking
+- Service marketplaces
+- AI-assisted applications
+- Business and portfolio websites
 
 ### Project Leadership
 
-I've coordinated development teams through:
-
-* Project planning
-* Task distribution
-* Milestone tracking
-* Team communication
-* Progress reporting
-* Stakeholder coordination
-* Evaluation and delivery
+I have coordinated development teams through project planning, task distribution, milestone tracking, team communication, progress reporting, stakeholder coordination, and evaluation and delivery.
 
 I aim to understand both **how software is built and how products move from idea to execution.**
 
@@ -123,14 +109,7 @@ I aim to understand both **how software is built and how products move from idea
 
 ## Beyond Code
 
-Technology is only one part of building useful products. I also invest in:
-
-* Continuous learning
-* Problem solving and human behavior
-* Communication and leadership
-* Entrepreneurship
-* Faith-driven growth
-* Writing and documenting ideas
+Technology is only one part of building useful products. I also invest in continuous learning, problem solving and human behavior, communication and leadership, entrepreneurship, faith-driven growth, and writing.
 
 Through **Code and Thought**, I share what I learn about software engineering, discipline, leadership, and thinking.
 
@@ -140,17 +119,19 @@ Through **Code and Thought**, I share what I learn about software engineering, d
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jennah198&theme=github_dark" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jennah198&theme=github_dark" alt="Profile summary" />
 
 <br><br>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Jennah198&theme=github-dark&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=Jennah198&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
 
 <br><br>
 
-<img src="https://github-readme-stats.vercel.app/api?username=Jennah198&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jennah198&theme=github-compact&hide_border=true&area=true" alt="Contribution graph" width="100%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jennah198&layout=compact&theme=github_dark&hide_border=true" />
+<br><br>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jennah198&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
 
 </div>
 
@@ -159,15 +140,12 @@ Through **Code and Thought**, I share what I learn about software engineering, d
 ## Let's Connect
 
 <p align="left">
-
-<a href="https://github.com/Jennah198">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/in/neziraworkuali">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
+  <a href="https://github.com/Jennah198">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/neziraworkuali">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 </p>
 
 ---
