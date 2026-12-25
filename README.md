@@ -26,6 +26,21 @@ I am a **Software Engineering student, full-stack developer, and technical proje
 
 ---
 
+## Featured Projects
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| **[Gasha](https://github.com/Jennah198/gasha-app)**<br><a href="https://gasha-beta.vercel.app"><img src="https://img.shields.io/badge/Live_demo-0F6E56?style=flat-square" alt="Live demo" /></a> | Women's digital safety app, built for the BRUH-Enat Hackathon 2026 | <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API" /> |
+| **[Voxlace](https://github.com/fetehadin/Voxlace)** | Team project: drafts X, LinkedIn and Telegram posts in your own voice | <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> |
+| **[Hidl](https://hidl.fetehadin.com)**<br><a href="https://hidl.fetehadin.com"><img src="https://img.shields.io/badge/Live_demo-0F6E56?style=flat-square" alt="Live demo" /></a> | Team project: a private journal with time-locked letters, countdowns and a photo calendar | <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" /> |
+| **[Amharic NER](https://github.com/Jennah198/amharic-ner-relation-extraction)** | Amharic named entity recognition and political relation extraction | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Transformers" /> <img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white" alt="spaCy" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> |
+| **[Amharic Voice](https://github.com/Jennah198/amharic-voice)** | Offline Amharic voice-to-text that handles mixed-in English | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> |
+| **[HMSA Website](https://github.com/Jennah198/hira-portfolio)**<br><a href="https://hira-muslim-students-association.vercel.app/"><img src="https://img.shields.io/badge/Live_demo-0F6E56?style=flat-square" alt="Live demo" /></a> | Multilingual website for the Hira Muslim Students Association | <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" /> |
+| **[Speak Daily](https://github.com/Jennah198/speak-daily)**<br><a href="https://speak-daily-three.vercel.app"><img src="https://img.shields.io/badge/Live_demo-0F6E56?style=flat-square" alt="Live demo" /></a> | Daily English speaking practice with recording and streaks | <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> |
+| **[Library 3D](https://github.com/Jennah198/library3d)** | A walk-through 3D library, browsable by language, year and author | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" /> |
+
+---
+
 ## What I Build
 
 I focus on software that addresses real problems and can move beyond the prototype stage.
@@ -57,6 +72,17 @@ I focus on software that addresses real problems and can move beyond the prototy
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,fastapi" alt="Backend" />
+</p>
+
+**AI and Machine Learning**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Transformers" />
+  <img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white" alt="spaCy" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=gradio&logoColor=white" alt="Gradio" />
+  <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API" />
 </p>
 
 **Databases and Services**
