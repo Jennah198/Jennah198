@@ -59,7 +59,7 @@ I focus on software that addresses real problems and can move beyond the prototy
 **Languages**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=typescript,javascript,python,cpp,sql" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=typescript,javascript,python,cpp" alt="Languages" />
 </p>
 
 **Frontend**
